@@ -1,0 +1,14 @@
+C:\Users\juanm\UTM\4cuatrimestre\estructuras_de_datos\parcial2\Listas_Proyecto_Equipo\bin\Debug\net8.0\ListasProyecto.exe
+C:\Users\juanm\UTM\4cuatrimestre\estructuras_de_datos\parcial2\Listas_Proyecto_Equipo\bin\Debug\net8.0\ListasProyecto.deps.json
+C:\Users\juanm\UTM\4cuatrimestre\estructuras_de_datos\parcial2\Listas_Proyecto_Equipo\bin\Debug\net8.0\ListasProyecto.runtimeconfig.json
+C:\Users\juanm\UTM\4cuatrimestre\estructuras_de_datos\parcial2\Listas_Proyecto_Equipo\bin\Debug\net8.0\ListasProyecto.dll
+C:\Users\juanm\UTM\4cuatrimestre\estructuras_de_datos\parcial2\Listas_Proyecto_Equipo\bin\Debug\net8.0\ListasProyecto.pdb
+C:\Users\juanm\UTM\4cuatrimestre\estructuras_de_datos\parcial2\Listas_Proyecto_Equipo\obj\Debug\net8.0\ListasProyecto.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\juanm\UTM\4cuatrimestre\estructuras_de_datos\parcial2\Listas_Proyecto_Equipo\obj\Debug\net8.0\ListasProyecto.AssemblyInfoInputs.cache
+C:\Users\juanm\UTM\4cuatrimestre\estructuras_de_datos\parcial2\Listas_Proyecto_Equipo\obj\Debug\net8.0\ListasProyecto.AssemblyInfo.cs
+C:\Users\juanm\UTM\4cuatrimestre\estructuras_de_datos\parcial2\Listas_Proyecto_Equipo\obj\Debug\net8.0\ListasProyecto.csproj.CoreCompileInputs.cache
+C:\Users\juanm\UTM\4cuatrimestre\estructuras_de_datos\parcial2\Listas_Proyecto_Equipo\obj\Debug\net8.0\ListasProyecto.dll
+C:\Users\juanm\UTM\4cuatrimestre\estructuras_de_datos\parcial2\Listas_Proyecto_Equipo\obj\Debug\net8.0\refint\ListasProyecto.dll
+C:\Users\juanm\UTM\4cuatrimestre\estructuras_de_datos\parcial2\Listas_Proyecto_Equipo\obj\Debug\net8.0\ListasProyecto.pdb
+C:\Users\juanm\UTM\4cuatrimestre\estructuras_de_datos\parcial2\Listas_Proyecto_Equipo\obj\Debug\net8.0\ListasProyecto.genruntimeconfig.cache
+C:\Users\juanm\UTM\4cuatrimestre\estructuras_de_datos\parcial2\Listas_Proyecto_Equipo\obj\Debug\net8.0\ref\ListasProyecto.dll
